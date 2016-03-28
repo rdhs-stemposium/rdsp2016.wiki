@@ -11,6 +11,7 @@ As of 2:20:01 PM EST on 3/28/2016, Version 1.2.5 is now live on the repo. This i
 
 ### Known Issues
 * Mobile devices with a screen-size of <9 may not display page correctly. @Michaelvas17 is fixing this issue. 
+**UPDATE: Issue has been fixed on most devices, except 4-inch devices and below. This should be fixed promptly**
 
 ## 1.2.3 & 1.2.4 <i>(Revision v1.2.4c)</i></b>
 ### Changes
